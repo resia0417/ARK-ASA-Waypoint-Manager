@@ -6,7 +6,7 @@ ARK: Survival Ascended のWaypoint(マップに打ったマーカー)を、ブ�
 
 編集対象は、GameUserSettings.ini の中に保存されている Waypoint データ(SavedMinimapMarks)です。
 
-**▶ 使ってみる: https://resia0417.github.io/ARK-ASA-Waypoint-Manager/ (仮置き: 公開用リポジトリの Pages URL に差し替えてください)**
+**▶ 使ってみる: https://resia0417.github.io/ARK-ASA-Waypoint-Manager/**
 
 ## 使い方
 
