@@ -1,2 +1,44 @@
-# ARK-ASA-Waypoint-Manager
-ARK: Survival Ascended の Waypoint（マップマーカー）をブラウザで一括編集できる無料ツール。GameUserSettings.ini の SavedMinimapMarks を一覧と地図で編集できます
+# ARK ASA Waypoint Manager Web (v1.0.0)
+
+ARK: Survival Ascended のWaypoint(マップに打ったマーカー)を、ブラウザでまとめて編集できるツールです。
+
+ゲーム内で1つずつ編集するのは大変なので、PCのブラウザで一覧と地図を見ながら、追加・編集・削除できるようにしました。インストールは不要で、ファイルがPCの外に送信されることもありません。
+
+編集対象は、GameUserSettings.ini の中に保存されている Waypoint データ(SavedMinimapMarks)です。
+
+**▶ 使ってみる: https://resia0417.github.io/ARK-ASA-Waypoint-Manager/ (仮置き: 公開用リポジトリの Pages URL に差し替えてください)**
+
+## 使い方
+
+1. Chrome か Edge でこのツールを開く
+2. 左側「GameUserSettings.ini」の Load ボタンから、ARKの `GameUserSettings.ini` を選ぶ
+   - 場所の目安: ARKのインストールフォルダ → `ShooterGame/Saved/Config/Windows/GameUserSettings.ini`
+3. Waypointの一覧と地図が表示されるので、追加・編集・削除する
+4. 終わったら Save ボタンでファイルに書き戻す
+
+※ ゲームを起動したまま編集すると、ゲーム終了時にファイルが上書きされて、編集が消えてしまうことがあります。ゲームを閉じてから編集してください。
+※ 心配な場合は、編集前に `GameUserSettings.ini` のコピーを取っておくと安心です。
+
+## できること
+
+- Waypointの一覧表示と地図表示(公式11マップ対応、Genesis Part 1 にも対応)
+- Waypointの追加・編集・削除(アイコンや色も、ゲーム内と同じものが選べます)
+- 名前で検索
+- リストの間でのドラッグ&ドロップによる移動
+- 「My Storage」: 自分用のWaypoint集を別ファイルに保存して使い回せます(使い始めは、空の `.txt` ファイルを用意して Load で開いてください)
+- 「Location Library」: オベリスク、アーティファクト洞窟、エクスプローラーノートなど、有名な場所のWaypointが最初から入っています。自分のINIやMy Storageへドラッグ&ドロップでコピーして使えます(収録データはASA版の情報がもとになっています)
+- 前回開いたファイルは、次に開いたとき自動で読み込み直せます
+
+## 注意
+
+- 使えるブラウザは Chrome と Edge です(Firefox / Safari では動きません)。スマートフォンでは使えません
+- 編集していないWaypointや、Waypoint以外のゲーム設定が書き換わることはありません
+- 上書きする直前の内容は、ブラウザの中に自動で控えが残ります
+
+## 免責事項
+
+本ツールは非公式のファンメイドツールであり、Studio Wildcard とは関係ありません。ARK: Survival Ascended は Studio Wildcard の商標です。本ツールの利用によって生じた損害について、作者は責任を負いません。ゲームデータの編集は自己責任で行ってください。
+
+## ライセンス
+
+本プロジェクトは [MIT License](./LICENSE) の下で公開されています。
